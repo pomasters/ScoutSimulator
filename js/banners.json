@@ -134,13 +134,12 @@
 					{ "rate": 0.2, "pool": ["SPOTLIGHT_4"] }
 				],
 				"5": [
-					{ "rate": 0.02, "pool": ["Arven_0952","Bugsy_0402","Lillie_0730","Professor Sycamore_0673","Viola_0666","Whitney_0586","Jasmine_0181","Nessa_0875","Leon_0898","Erika_0764","Skyla_0468","Rosa_0225","Siebold_0224"] },
-					{ "rate": 0.05, "pool": ["SPOTLIGHT_5"] }
+					{ "rate": 0.07, "pool": ["SPOTLIGHT_5","Whitney_0586","Jasmine_0181","Nessa_0875","Leon_0898","Erika_0764","Skyla_0468","Rosa_0225","Siebold_0224"] }
 				]
 			},
 			"guaranteed": [],
 			"exclude": ["FROM_2026-12-01"],
-			"pullButtons": ["SELECTx11"]
+			"pullButtons": ["GEMx11_LARGE"]
 		},
 		"event_8110_3W_MasterExFes_01": {
 			"scoutId": "event_8110_3W_MasterExFes_01",
