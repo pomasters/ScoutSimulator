@@ -56,6 +56,7 @@ function processSyncPairs(syncPairs) {
 	const pools = {};
 
 	syncPairs.forEach(p => {
+		if(typeof p.releaseDate === "number") p.releaseDate = new Date(p.releaseDate * 1000).toISOString().slice(0, 10);
 		const indexKey = `${p.trainerName}_${p.pokemonNumber}`;
 		index.set(indexKey, p);
 
