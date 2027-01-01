@@ -1,5 +1,97 @@
 {
 	"SYNCPAIR_SCOUT": {
+		"event_8120_1W_Bsearch_08": {
+			"scoutId": "event_8120_1W_Bsearch_08",
+			"name": "New Year’s exclusive! 5★-Only Lucky Scout",
+			"image": "./banners/event_8120_1W_Bsearch_08.png",
+			"scoutPoints": 1,
+			"startDate": "2026-12-31 15:00:00 UTC",
+			"endDate": "2027-01-15 06:00:00 UTC",
+			"rarities": {
+				"3": [],
+				"4": [],
+				"5": [
+					{ "rate": 0.02, "pool": ["MASTERFAIR_5"] },
+					{ "rate": 0.06, "pool": ["SEASONAL_5"] },
+					{ "rate": 0.06, "pool": ["SPECIALCOSTUME_5"] },
+					{ "rate": 0.06, "pool": ["VARIETY_5"] },
+					{ "rate": 0.2, "pool": ["POKEFAIR_5"] },
+					{ "rate": 0.6, "pool": ["SPOTLIGHT_5"] }
+				]
+			},
+			"guaranteed": [],
+			"exclude": ["FROM_2026-08-31"],
+			"pullButtons": ["PAIDx11"]
+		},
+		"event_7120_1W_Bsearch_01": {
+			"scoutId": "event_7120_1W_Bsearch_01",
+			"name": "New Year’s exclusive! Select Master Fair Lucky Scout",
+			"image": "./banners/event_7120_1W_Bsearch_01.png",
+			"scoutPoints": 1,
+			"startDate": "2026-12-31 15:00:00 UTC",
+			"endDate": "2027-01-15 06:00:00 UTC",
+			"rarities": {
+				"3": [
+					{ "rate": 0.68, "pool": ["SPOTLIGHT_3"] }
+				],
+				"4": [
+					{ "rate": 0.2, "pool": ["SPOTLIGHT_4"] }
+				],
+				"5": [
+					{ "rate": 0.01, "pool": ["Kieran_1019","MASTERFAIR_5"] },
+					{ "rate": 0.11, "pool": ["SPOTLIGHT_5"] }
+				]
+			},
+			"guaranteed": [],
+			"exclude": ["FROM_2026-12-31"],
+			"pullButtons": ["GEMx11_10k_SELECT"]
+		},
+		"event_8120_1W_Bsearch_06": {
+			"scoutId": "event_8120_1W_Bsearch_06",
+			"name": "New Year’s exclusive! Select Terastal Lucky Scout",
+			"image": "./banners/event_8120_1W_Bsearch_06.png",
+			"scoutPoints": 1,
+			"startDate": "2026-12-31 15:00:00 UTC",
+			"endDate": "2027-01-15 06:00:00 UTC",
+			"rarities": {
+				"3": [
+					{ "rate": 0.73, "pool": ["SPOTLIGHT_3"] }
+				],
+				"4": [
+					{ "rate": 0.2, "pool": ["SPOTLIGHT_4"] }
+				],
+				"5": [
+					{ "rate": 0.01, "pool": ["Raifort_0094","Flannery_0219","Larry_0775","Kieran_0162","Drayton_1018","Florian_0469","Brassius_0185","Lana_0977","Miriam_0748","Lacey_0547","Red_0006|2","Gloria_0815|2","Irida_0157","Kieran_1019","Carmine_1013"] },
+					{ "rate": 0.06, "pool": ["SPOTLIGHT_5"] }
+				]
+			},
+			"guaranteed": [],
+			"exclude": ["FROM_2026-12-31"],
+			"pullButtons": ["PAIDx25_10k"]
+		},
+		"event_7120_1W_PokeFes_03": {
+			"scoutId": "event_7120_1W_PokeFes_03",
+			"name": "New Year’s exclusive! Daily Lucky 100-Gem Fair",
+			"image": "./banners/event_7120_1W_PokeFes_03.png",
+			"scoutPoints": 1,
+			"startDate": "2026-12-31 15:00:00 UTC",
+			"endDate": "2027-01-15 06:00:00 UTC",
+			"rarities": {
+				"3": [
+					{ "rate": 0.70, "pool": ["SPOTLIGHT_3"] }
+				],
+				"4": [
+					{ "rate": 0.2, "pool": ["SPOTLIGHT_4"] }
+				],
+				"5": [
+					{ "rate": 0.02, "pool": ["POKEFAIR_5"] },
+					{ "rate": 0.08, "pool": ["SPOTLIGHT_5"] }
+				]
+			},
+			"guaranteed": [],
+			"exclude": ["FROM_2026-12-31"],
+			"pullButtons": ["GEMx1_100"]
+		},
 		"event_8120_1W_ExPokeFes_04": {
 			"scoutId": "event_8120_1W_ExPokeFes_04",
 			"name": "Corbeau EX Fair",
